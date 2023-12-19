@@ -4,7 +4,8 @@
 Things like updating Windows, etc. 
 
 
-.. note:: Consider your goals before following the next steps. There are "offline" installers available for download for most of these packages. If you are bringing up multiple computers to the latest, then using an offline installer may be quicker than downloading mutiple copies of all these programs. It is also handy to keep installers availble for on the fly troubleshooting, such as at a competition with limited internet access..
+> [!NOTE]  
+> Consider your goals before following the next steps. There are "offline" installers available for download for most of these packages. If you are bringing up multiple computers to the latest, then using an offline installer may be quicker than downloading mutiple copies of all these programs. It is also handy to keep installers availble for on the fly troubleshooting, such as at a competition with limited internet access..
 
 
 ## FRC Game Tools
